@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+    .cart {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+    .cart-item:last-child {
+      border-bottom: none;
+    }
+    .item-info {
+      flex: 2;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .controls button {
+      padding: 4px 8px;
+      cursor: pointer;
+    }
+    .delete {
+      background: crimson;
+      color: white;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .like {
+      font-size: 20px;
+      cursor: pointer;
+      color: grey;
+      background: none;
+      border: none;
+    }
+    .like.liked {
+      color: red;
+    }
+    .total {
+      text-align: right;
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cart">
+    <h2>My Shopping Cart</h2>
+
+    <!-- Item 1 -->
+    <div class="cart-item">
+      <div class="item-info">
+        <h4>Apple</h4>
+        <p class="price" data-price="2.50">$2.50 each</p>
+      </div>
+      <div class="controls">
+        <button class="minus">-</button>
+        <span class="quantity">1</span>
+        <button class="plus">+</button>
+        <button class="like">♥</button>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="cart-item">
+      <div class="item-info">
+        <h4>Orange</h4>
+        <p class="price" data-price="3.00">$3.00 each</p>
+      </div>
+      <div class="controls">
+        <button class="minus">-</button>
+        <span class="quantity">2</span>
+        <button class="plus">+</button>
+        <button class="like">♥</button>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="cart-item">
+      <div class="item-info">
+        <h4>Banana</h4>
+        <p class="price" data-price="1.20">$1.20 each</p>
+      </div>
+      <div class="controls">
+        <button class="minus">-</button>
+        <span class="quantity">3</span>
+        <button class="plus">+</button>
+        <button class="like">♥</button>
+        <button class="delete">Delete</button>
+      </div>
+    </div>
+
+    <!-- Total -->
+    <div class="total">
+      Total: <span id="total-price">0.00 $</span>
+    </div>
+  </div>
+
+  <!-- Link JS file or put inside script -->
+  <script src="index.js"></script>
+</body>
+</html>
